@@ -5,7 +5,7 @@
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFJNc2Q5a1BOcGdncWRReUsrNFF5eWN0NWk5R09GS09WMmdFMzhhLzJrVVhmMWtOYUxjSlNva0MyUEZnRUtkQnFTVmEvemxxMkk4eFVuY2pJNEV5bFpOSHNRYkdQVWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA1NTMzCWZpbGU6VHVuY2hGbG93XzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMApUdTgzblRXTlhScGJIRFUrZ2NmOHNGU2tWYUJFaTh4R2tSYnNzRFBZWDJPeGE4cVJVYjRqay9qeHZGdC92elQ1cGpCUEV2QS9kaTkwcmNLMWkzMEtEQT09Cg==",
-      "url": "https://github.com/khaftab/tunchflow-releases/blob/main/latest.json"
+      "url": "https://raw.githubusercontent.com/khaftab/tunchflow-releases/refs/heads/main/latest.json"
     }
   }
 }
