@@ -4,8 +4,8 @@
   "pub_date": "2026-12-28T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFJNc2Q5a1BOcHJaREYrSkplWHZ3UFR3YnhSTjdHSEduUTE5Ly9RQlJQUStCOVgxT3pMRm1GSk9JSkNONW5lVkVIN0FvMnNhMUpRaUJGTTYvM2JpQ2ZXTHZuNm5ycndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg2ODIyCWZpbGU6VHVuY2hGbG93XzEuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMQpKWWFqS2pPUWpqMU41Vk5NSDg4ZTJQNGVQY21lcWxVamdPQTIya1ZSSmpRdU1aL0wzV2JjSGFHcExZNE5ZSjl6MUI2NkF0cVdDSTBkK3lvSkJLSDFBQT09Cg",
-      "url": "https://github.com/khaftab/tunchflow-releases/releases/download/1.2.1/TunchFlow_1.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFJNc2Q5a1BOcGh2K1BtVkhsOXpOa3NHQWpQZWc1ZUxPQ3BTdS85cE01VitycmQ5N2xhUTdURWZKbzdCUXNYbWRrWWtHaUlHRXdIaCtBeFRFb0pHVmFQOEc0emdpb0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk1ODgxCWZpbGU6VHVuY2hGbG93XzEuMi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMgpWMkVoRFBMWTYyZEFTT3h5dDRqc2tKRUpqdHdUKzF4Z3FDNXZpWmdaTDdFK0dGMzd6c2phRVpTRzB3MEJKOWp0RThNeTBUN3dRTlEvOXFYcXo0aDlCUT09Cg==",
+      "url": "https://github.com/khaftab/tunchflow-releases/releases/download/1.2.2/TunchFlow_1.2.2_x64-setup.exe"
     }
   }
 }
