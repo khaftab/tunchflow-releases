@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "notes": "Bug fixes and improvements",
+  "version": "1.2.1",
+  "notes": "Update logo",
   "pub_date": "2026-12-28T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFJNc2Q5a1BOcHZXSWx1MXZuMUY4US80eG02M2VQNHFtMVp1TGs1T0ljRk5hU2JKdmxlNlJhSnd3bk9uR0VZMVdxQy9JVE9IL0ZubXIwb2xieHIzNUdVai9IYVBlMmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg0MzExCWZpbGU6VHVuY2hGbG93XzEuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMAphZGFOR3FzNFpHMEQxaC8zZy96eFZGTnJ5Zlc4QnU0NWprZGd3UHN5Q1pYVnMxS0piVmtrTkpKRXpnUTYydEIrRzNSbUlJTlRBRHhPS3FINjBhVzREdz09Cg==",
-      "url": "https://github.com/khaftab/tunchflow-releases/releases/download/1.2.0/TunchFlow_1.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFJNc2Q5a1BOcHJaREYrSkplWHZ3UFR3YnhSTjdHSEduUTE5Ly9RQlJQUStCOVgxT3pMRm1GSk9JSkNONW5lVkVIN0FvMnNhMUpRaUJGTTYvM2JpQ2ZXTHZuNm5ycndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg2ODIyCWZpbGU6VHVuY2hGbG93XzEuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMQpKWWFqS2pPUWpqMU41Vk5NSDg4ZTJQNGVQY21lcWxVamdPQTIya1ZSSmpRdU1aL0wzV2JjSGFHcExZNE5ZSjl6MUI2NkF0cVdDSTBkK3lvSkJLSDFBQT09Cg",
+      "url": "https://github.com/khaftab/tunchflow-releases/releases/download/1.2.1/TunchFlow_1.2.1_x64-setup.exe"
     }
   }
 }
