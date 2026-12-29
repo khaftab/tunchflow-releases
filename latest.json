@@ -1,11 +1,11 @@
 {
-  "version": "1.2.2",
-  "notes": "Update logo",
+  "version": "1.2.3",
+  "notes": "Add new modal instead of bar",
   "pub_date": "2026-12-28T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFJNc2Q5a1BOcGh2K1BtVkhsOXpOa3NHQWpQZWc1ZUxPQ3BTdS85cE01VitycmQ5N2xhUTdURWZKbzdCUXNYbWRrWWtHaUlHRXdIaCtBeFRFb0pHVmFQOEc0emdpb0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk1ODgxCWZpbGU6VHVuY2hGbG93XzEuMi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMgpWMkVoRFBMWTYyZEFTT3h5dDRqc2tKRUpqdHdUKzF4Z3FDNXZpWmdaTDdFK0dGMzd6c2phRVpTRzB3MEJKOWp0RThNeTBUN3dRTlEvOXFYcXo0aDlCUT09Cg==",
-      "url": "https://github.com/khaftab/tunchflow-releases/releases/download/1.2.2/TunchFlow_1.2.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFJNc2Q5a1BOcGttZkNvS09SV1E1dks3d0ZiTDZMSUVNZkNUc0UzRUNoYURkRVF1S2U1QkFuZWova051SWVRdytZVDZJL2hKVGhaNWhzc0ROS1dKWmZJWWxSSkFUL3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUzNTcwCWZpbGU6VHVuY2hGbG93XzEuMi4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMwpveExpNWRaVWFWL0hXSEoyZWpJT2xTV0JNTCtkTGo3aHU5bnRaYi9GMWROQUFqNXhHamhSeXJMZWc5RzFBQi8wTmM2VHU2bmMxT0lkMEZFZmc1TDZEdz09Cg==",
+      "url": "https://github.com/khaftab/tunchflow-releases/releases/download/1.2.3/TunchFlow_1.2.3_x64-setup.exe"
     }
   }
 }
